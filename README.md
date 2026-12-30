@@ -2,11 +2,24 @@
 
 **Electrical Engineer · Hardware testing · Embedded systems**
 
-I am an electrical engineer with a degree from **UNESP (August 2026)**. I work with electronic hardware testing, component-level troubleshooting and laboratory operations at TDM GRID, where my formal role is **Assistente Técnico de Proteção e Controle**.
+I am an electrical engineer with a degree from **UNESP**. I work with electronic hardware testing, component-level troubleshooting and laboratory operations at TDM GRID, where my formal role is **Assistente Técnico de Proteção e Controle**.
 
 My work includes bench instrumentation, Python scripts for reports and equipment logs, and technical collaboration with the manufacturer Vebko. In my academic and team projects, I combine power electronics, PCB design and ESP32 firmware.
 
-## Selected projects
+## Professional projects
+
+### [Laboratory automation tools](https://github.com/enzolfernandes/automation-scripts)
+
+I define the requirements, guide AI-assisted development, and test and refine these tools for laboratory routines.
+
+- **[AMT205 Thermal Validator](https://github.com/enzolfernandes/automation-scripts/tree/main/AMT205%20Thermal%20Validator):** Python application that monitors thermal tests on a Vebko test set and generates Excel reports.
+- **[RT430 PTP Active Probe](https://github.com/enzolfernandes/automation-scripts/tree/main/RT430%20PTP%20Active%20Probe):** Python probe for diagnosing IEEE 1588 peer-delay messages with a GE Reason RT430 clock.
+- **[Fluke 8846A console](https://github.com/enzolfernandes/automation-scripts/tree/main/fluke-8846a-console):** PowerShell RS-232/SCPI communication with a bench multimeter.
+- **[bulkWordCreator](https://github.com/enzolfernandes/automation-scripts/tree/main/bulkWordCreator):** Word test reports generated from Excel records.
+
+## Personal projects
+
+My academic, robotics team and independent projects. I built Azorius, Talaria and TrabaIA with AI-assisted development.
 
 ### [ESP32 BLDC ESC — my final degree project](https://github.com/enzolfernandes/esp32-bldc-esc)
 
@@ -23,19 +36,6 @@ I contributed to the [TERA team's project](https://github.com/roboticatera/Comba
 My contributions include changes to locomotion commands, motor-stop commands on controller disconnection, and adaptation to a unidirectional weapon ESC.
 
 [Locomotion changes](https://github.com/enzolfernandes/combatIO/commit/12527322fff6e27bc620f852db3d01cad864fc83) · [Disconnection handling](https://github.com/enzolfernandes/combatIO/commit/440a736070e4b5e61b1fc55070fb83deb96480b1) · [ESC adaptation](https://github.com/enzolfernandes/combatIO/commit/a3fbd44a5bf5782af3b5fd2ee67f7c70121aa490)
-
-### [Laboratory automation tools](https://github.com/enzolfernandes/automation-scripts)
-
-I define the requirements, guide AI-assisted development, and test and refine these tools for laboratory routines.
-
-- **[AMT205 Thermal Validator](https://github.com/enzolfernandes/automation-scripts/tree/main/AMT205%20Thermal%20Validator):** Python application that monitors thermal tests on a Vebko test set and generates Excel reports.
-- **[RT430 PTP Active Probe](https://github.com/enzolfernandes/automation-scripts/tree/main/RT430%20PTP%20Active%20Probe):** Python probe for diagnosing IEEE 1588 peer-delay messages with a GE Reason RT430 clock.
-- **[Fluke 8846A console](https://github.com/enzolfernandes/automation-scripts/tree/main/fluke-8846a-console):** PowerShell RS-232/SCPI communication with a bench multimeter.
-- **[bulkWordCreator](https://github.com/enzolfernandes/automation-scripts/tree/main/bulkWordCreator):** Word test reports generated from Excel records.
-
-## Personal projects
-
-These are projects of my own, also built with AI-assisted development.
 
 ### [Azorius — Magic: The Gathering judge and deckbuilder](https://github.com/enzolfernandes/azorius)
 

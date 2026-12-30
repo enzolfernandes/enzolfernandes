@@ -24,9 +24,30 @@ My contributions include changes to locomotion commands, motor-stop commands on 
 
 [Locomotion changes](https://github.com/enzolfernandes/combatIO/commit/12527322fff6e27bc620f852db3d01cad864fc83) · [Disconnection handling](https://github.com/enzolfernandes/combatIO/commit/440a736070e4b5e61b1fc55070fb83deb96480b1) · [ESC adaptation](https://github.com/enzolfernandes/combatIO/commit/a3fbd44a5bf5782af3b5fd2ee67f7c70121aa490)
 
-### [My laboratory and study automation scripts](https://github.com/enzolfernandes/automation-scripts)
+### [Laboratory automation tools](https://github.com/enzolfernandes/automation-scripts)
 
-I use scripting to support laboratory tasks and my studies. My public examples include [Python document generation from spreadsheet records](https://github.com/enzolfernandes/automation-scripts/blob/main/bulkWordCreator/bulkWordCreator.py) and a [PowerShell serial console for a Fluke 8846A](https://github.com/enzolfernandes/automation-scripts/tree/main/fluke-8846a-console).
+I define the requirements, guide AI-assisted development, and test and refine these tools for laboratory routines.
+
+- **[AMT205 Thermal Validator](https://github.com/enzolfernandes/automation-scripts/tree/main/AMT205%20Thermal%20Validator):** Python application that monitors thermal tests on a Vebko test set and generates Excel reports.
+- **[RT430 PTP Active Probe](https://github.com/enzolfernandes/automation-scripts/tree/main/RT430%20PTP%20Active%20Probe):** Python probe for diagnosing IEEE 1588 peer-delay messages with a GE Reason RT430 clock.
+- **[Fluke 8846A console](https://github.com/enzolfernandes/automation-scripts/tree/main/fluke-8846a-console):** PowerShell RS-232/SCPI communication with a bench multimeter.
+- **[bulkWordCreator](https://github.com/enzolfernandes/automation-scripts/tree/main/bulkWordCreator):** Word test reports generated from Excel records.
+
+## Personal projects
+
+These are projects of my own, also built with AI-assisted development.
+
+### [Azorius — Magic: The Gathering judge and deckbuilder](https://github.com/enzolfernandes/azorius)
+
+A Python and Streamlit prototype that answers rules questions from the official Comprehensive Rules and card text, and builds or adjusts Commander decks with prices in Brazilian reais. It works with Gemini, OpenAI or Claude, in Portuguese and English, with voice input and shared rooms for the whole table.
+
+### [Talaria — Windows tray utility for Hermes Agent](https://github.com/enzolfernandes/talaria)
+
+An independent, unofficial utility that sets up a Hermes AI Agent server on Windows and shows its status in the notification area. It is written in C# and PowerShell, connects through Tailscale, and comes with an installer, automated tests and an MIT license.
+
+### TrabaIA — multi-agent job search assistant (private repository)
+
+A Python pipeline with an SQLite queue, operated by a team of AI agents. It finds job openings, compares them with my profile, prepares application materials and tracks replies.
 
 ## Tools I use
 
@@ -35,10 +56,11 @@ I use scripting to support laboratory tasks and my studies. My public examples i
 | Laboratory work | Oscilloscopes, multimeters, programmable supplies, troubleshooting and Python |
 | My academic hardware project | Altium Designer, LTspice, PCB design and MATLAB plots from simulation data |
 | Embedded projects | C/C++, ESP32, PlatformIO/VS Code, FreeRTOS, ADC, PWM and Bluetooth |
+| Software and automation | Python, PowerShell, SQLite, Streamlit, LLM APIs and AI-assisted development |
 | Collaboration | Git/GitHub, with my contributions linked above |
 
 I speak **Portuguese natively** and **English fluently**. I am interested in electronic hardware, firmware, embedded systems, testing and validation.
 
 [LinkedIn](https://www.linkedin.com/in/enzolfernandes/)
 
-*Presentation updated on 17 October 2026.*
+*Presentation updated on 29 December 2026.*
